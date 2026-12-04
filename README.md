@@ -18,8 +18,6 @@ copertura nuvolosa media
 durata dell'insolazione
 derivata wind_speed³ (la potenza eolica cresce circa con il cubo della velocità)
 
-È necessaria una connessione a internet per questa fase.
-
 Pipeline
 Esplorazione: struttura del dataset, valori mancanti, duplicati.
 Normalizzazione temporale: parsing in UTC, indice temporale ordinato, somma dei duplicati orari.
